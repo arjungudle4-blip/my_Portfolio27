@@ -95,7 +95,8 @@ export default function Home() {
             width={16}
             height={16}
           />
-          Go to nextjs.org →
+          Go to nextjs.→
+         <b>Name:Arjun Gudle</b>
         </a>
       </footer>
     </div>
